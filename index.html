@@ -1,63 +1,47 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="light">
+<html lang="en" class="scroll-smooth">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>BUILDX — Construction Project Management</title>
-  <meta name="description" content="BUILDX — Build Your Dream. We Manage The Rest. Premium SaaS Construction Project Management Dashboard." />
+  <title>BUILDX — Build Your Dream. We Manage The Rest.</title>
+  <meta name="description" content="BUILDX is a centralized construction marketplace connecting homeowners with trusted construction companies, building designs, site testing, and AI budgeting." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="src/styles/tokens.css" />
-  <link rel="stylesheet" href="src/styles/layout.css" />
-  <link rel="stylesheet" href="src/styles/components.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
   <script>
-    (function() {
-      try {
-        var savedTheme = localStorage.getItem('buildx_theme');
-        if (savedTheme === 'dark' || (!savedTheme && window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
-          document.documentElement.setAttribute('data-theme', 'dark');
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            navy: { DEFAULT: '#142B46', dark: '#0D1E33', light: '#1E3F66' },
+            construction: { DEFAULT: '#F59E0B', hover: '#D97706' }
+          },
+          fontFamily: {
+            sans: ['Poppins', 'Inter', 'system-ui', 'sans-serif']
+          },
+          boxShadow: {
+            soft: '0 10px 30px -10px rgba(20, 43, 70, 0.12)',
+            elevated: '0 20px 45px -15px rgba(20, 43, 70, 0.18)'
+          }
         }
-      } catch (e) {}
-    })();
+      }
+    };
   </script>
+  <style>
+    body { font-family: 'Poppins', 'Inter', system-ui, sans-serif; }
+    @keyframes fadeInUp {
+      from { opacity: 0; transform: translateY(12px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .animate-fade-in-up { animation: fadeInUp 0.42s cubic-bezier(0.22, 1, 0.36, 1) both; }
+  </style>
 </head>
-<body>
-  <div id="app-root" class="bx-app"></div>
-  <div id="modal-root"></div>
-  <div id="toast-root" class="bx-toast-stack" aria-live="polite"></div>
+<body class="bg-slate-50 text-[#142B46] antialiased">
+  <div id="root"></div>
 
-  <!-- Core State & Data -->
-  <script src="src/data/mockData.js"></script>
-  <script src="src/state/store.js"></script>
-
-  <!-- Reusable UI Components -->
-  <script src="src/components/ui/Icon.js"></script>
-  <script src="src/components/ui/Badge.js"></script>
-  <script src="src/components/ui/Button.js"></script>
-  <script src="src/components/ui/AvatarGroup.js"></script>
-  <script src="src/components/ui/ProgressBar.js"></script>
-  <script src="src/components/ui/StatCard.js"></script>
-  <script src="src/components/ui/ProjectCard.js"></script>
-  <script src="src/components/ui/Charts.js"></script>
-  <script src="src/components/ui/Modal.js"></script>
-  <script src="src/components/ui/Toast.js"></script>
-
-  <!-- Navigation & Shell Components -->
-  <script src="src/components/shell/Sidebar.js"></script>
-  <script src="src/components/shell/Topbar.js"></script>
-  <script src="src/components/shell/CommandPalette.js"></script>
-  <script src="src/components/shell/ProjectDrawer.js"></script>
-
-  <!-- Feature Views -->
-  <script src="src/views/OverviewView.js"></script>
-  <script src="src/views/ProjectsView.js"></script>
-  <script src="src/views/TasksView.js"></script>
-  <script src="src/views/BudgetView.js"></script>
-  <script src="src/views/GalleryView.js"></script>
-  <script src="src/views/TeamView.js"></script>
-
-  <!-- App Bootstrap -->
-  <script src="src/app.js"></script>
+  <script crossorigin src="https://unpkg.com/react@18/umd/react.production.min.js"></script>
+  <script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js"></script>
+  <script src="src/runtime/buildx-home.js"></script>
 </body>
 </html>

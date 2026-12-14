@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0F2138"/>
+      <stop offset="60%" stop-color="#142B46"/>
+      <stop offset="100%" stop-color="#22456E"/>
+    </linearGradient>
+    <linearGradient id="warm" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#F59E0B" stop-opacity="0.05"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="700" fill="url(#sky)"/>
+  <rect width="1200" height="700" fill="url(#warm)"/>
+  <path d="M0 540 L1200 540 L1200 700 L0 700 Z" fill="#0B192B"/>
+  <rect x="260" y="250" width="680" height="290" rx="8" fill="#1C395B" stroke="rgba(255,255,255,0.2)" stroke-width="2"/>
+  <rect x="220" y="230" width="760" height="24" rx="4" fill="#F59E0B"/>
+  <rect x="330" y="150" width="380" height="100" rx="6" fill="#234770" stroke="rgba(255,255,255,0.2)"/>
+  <rect x="310" y="138" width="420" height="16" rx="4" fill="#E2E8F0"/>
+  <rect x="310" y="300" width="220" height="170" rx="4" fill="rgba(245,158,11,0.28)" stroke="rgba(255,255,255,0.35)"/>
+  <rect x="570" y="300" width="290" height="170" rx="4" fill="rgba(255,255,255,0.14)" stroke="rgba(255,255,255,0.35)"/>
+  <rect x="360" y="172" width="140" height="60" rx="4" fill="rgba(245,158,11,0.35)"/>
+  <rect x="520" y="172" width="160" height="60" rx="4" fill="rgba(255,255,255,0.16)"/>
+</svg>

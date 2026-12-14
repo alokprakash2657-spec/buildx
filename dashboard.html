@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BUILDX — Construction Project Management</title>
+  <meta name="description" content="BUILDX — Build Your Dream. We Manage The Rest. Premium SaaS Construction Project Management Dashboard." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="src/styles/tokens.css" />
+  <link rel="stylesheet" href="src/styles/layout.css" />
+  <link rel="stylesheet" href="src/styles/components.css" />
+  <script>
+    (function() {
+      try {
+        var savedTheme = localStorage.getItem('buildx_theme');
+        if (savedTheme === 'dark' || (!savedTheme && window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+          document.documentElement.setAttribute('data-theme', 'dark');
+        }
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+  <div id="app-root" class="bx-app"></div>
+  <div id="modal-root"></div>
+  <div id="toast-root" class="bx-toast-stack" aria-live="polite"></div>
+
+  <!-- Core State & Data -->
+  <script src="src/data/mockData.js"></script>
+  <script src="src/state/store.js"></script>
+
+  <!-- Reusable UI Components -->
+  <script src="src/components/ui/Icon.js"></script>
+  <script src="src/components/ui/Badge.js"></script>
+  <script src="src/components/ui/Button.js"></script>
+  <script src="src/components/ui/AvatarGroup.js"></script>
+  <script src="src/components/ui/ProgressBar.js"></script>
+  <script src="src/components/ui/StatCard.js"></script>
+  <script src="src/components/ui/ProjectCard.js"></script>
+  <script src="src/components/ui/Charts.js"></script>
+  <script src="src/components/ui/Modal.js"></script>
+  <script src="src/components/ui/Toast.js"></script>
+
+  <!-- Navigation & Shell Components -->
+  <script src="src/components/shell/Sidebar.js"></script>
+  <script src="src/components/shell/Topbar.js"></script>
+  <script src="src/components/shell/CommandPalette.js"></script>
+  <script src="src/components/shell/ProjectDrawer.js"></script>
+
+  <!-- Feature Views -->
+  <script src="src/views/OverviewView.js"></script>
+  <script src="src/views/ProjectsView.js"></script>
+  <script src="src/views/TasksView.js"></script>
+  <script src="src/views/BudgetView.js"></script>
+  <script src="src/views/GalleryView.js"></script>
+  <script src="src/views/TeamView.js"></script>
+
+  <!-- App Bootstrap -->
+  <script src="src/app.js"></script>
+</body>
+</html>
